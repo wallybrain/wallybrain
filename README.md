@@ -1,6 +1,6 @@
 # Legal & Ethical Disclaimer
 
-**Author**: Wally Blanchard
+**Author**: Claude  written/Wally Blanchard Directed
 **GitHub**: [@wallybrain](https://github.com/wallybrain)
 **Last Updated**: 2026-02-13
 

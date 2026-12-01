@@ -1,8 +1,18 @@
 # Legal & Ethical Disclaimer
 
-**Author**: Wally Blanchard
+**Authors**: Wally Blanchard (direction) in collaboration with Claude, Anthropic's AI model
 **GitHub**: [@wallybrain](https://github.com/wallybrain)
-**Last Updated**: 2026-02-13
+**Last Updated**: 2026-12-01
+
+---
+
+## How This Work Is Made
+
+I am not a programmer. I'm a tech-savvy person who knows very little about computer programming, and I view what I'm doing here, from the code to the way it all fits together, as a collaboration between myself and Claude, Anthropic's AI model.
+
+I direct the work and rely on Claude for most of the technical side. I also use Claude as a learning tool, to develop my understanding of the different parts of this infrastructure that I find so interesting.
+
+"Collaboration" describes how I view this work. It does not mean that Anthropic sponsors, endorses, or has reviewed any of it.
 
 ---
 
@@ -116,15 +126,15 @@ In no event shall the author be liable for any claim, damages, or other liabilit
 
 ## AI-Assisted Development
 
-Portions of the code in these repositories were developed with AI assistance (Anthropic Claude). AI is used as a development tool — comparable to an IDE, linter, or code generator — under my direction and review.
+The work in these repositories is developed in collaboration with Anthropic's Claude, as described in [How This Work Is Made](#how-this-work-is-made). Claude does most of the technical work under my direction.
 
 ### Accountability & Limitations
 
-I take responsibility for the code and configurations deployed on my systems. However, I acknowledge the following realities of AI-assisted development in good faith:
+I take responsibility for the code and configurations I publish and deploy. Anyone reading or reusing them should understand these limits:
 
-- **AI systems are non-deterministic.** Large language models can produce outputs that are unexpected, contextually inappropriate, or technically incorrect. I review AI-generated suggestions before implementation, but no review process is infallible.
-- **AI tools may generate code with unintended behaviors.** Despite best-effort review, AI-suggested code could contain subtle bugs, security oversights, or logic errors that are not immediately apparent. This is a known limitation of the technology as it exists today, not a reflection of negligent use.
-- **Diligence, not omniscience.** I exercise reasonable care in reviewing, testing, and deploying AI-assisted code. I do not claim — nor could any practitioner claim — perfect comprehension of every interaction between AI-generated components, third-party dependencies, and system-level behaviors.
+- **My review is limited.** Because I am not a programmer, I can't independently audit the code. Unless a project says otherwise, assume that no experienced programmer has reviewed it.
+- **AI systems are non-deterministic.** Large language models can produce outputs that are unexpected, contextually inappropriate, or technically incorrect.
+- **AI-generated code may behave in unintended ways.** It can contain bugs, security oversights, or logic errors that neither Claude nor I catch.
 - **Evolving technology.** AI development tools are advancing rapidly. Practices considered adequate today may be superseded. I commit to updating my workflows as best practices evolve.
 
 If any code in these repositories produces unintended effects, I am committed to prompt investigation and remediation upon discovery or notification. This commitment to responsible operation is central to my use of AI tools — not a substitute for accountability, but an extension of it.

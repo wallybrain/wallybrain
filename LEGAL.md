@@ -1,6 +1,7 @@
 # Legal & Ethical Disclaimer
 
-**Authors**: Wally Blanchard (direction) in collaboration with Claude, Anthropic's AI model
+**Author**: Wally Blanchard  
+**Developed in collaboration with**: Claude, Anthropic's AI model  
 **GitHub**: [@wallybrain](https://github.com/wallybrain)
 **Last Updated**: 2026-12-01
 
